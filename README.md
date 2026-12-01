@@ -10,7 +10,7 @@ piece of content into many.
 
 ## What I'm building
 
-**marketing-agents** (in progress)
+**[marketing-agents](https://github.com/busevolkan/marketing-agents)** (in progress)
 Claude Code skills and agents, all running on one fictional B2B SaaS company:
 
 - **Customer insights agent:** turns reviews and call transcripts into themes
